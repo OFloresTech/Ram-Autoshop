@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoStyle Pro - Accesorios y Polarizado Automotriz</title>
+    <meta name="description" content="Especialistas en polarizado automotriz, instalación de alarmas, CarPlay, sistemas de audio y accesorios para tu vehículo en México.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-car"></i>
+                <span>AutoStyle Pro</span>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#inicio" class="nav-link">Inicio</a>
+                <a href="#servicios" class="nav-link">Servicios</a>
+                <a href="#nosotros" class="nav-link">Nosotros</a>
+                <a href="#galeria" class="nav-link">Galería</a>
+                <a href="#contacto" class="nav-link">Contacto</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">Especialistas en <span class="highlight">Accesorios Automotrices</span></h1>
+                <p class="hero-subtitle">Polarizado, alarmas, CarPlay, audio y más. Dale estilo y funcionalidad a tu vehículo con nuestros servicios profesionales.</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="contactWhatsApp('general')">
+                        <i class="fab fa-whatsapp"></i>
+                        Contactar Ahora
+                    </button>
+                    <a href="#servicios" class="btn btn-secondary">Ver Servicios</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <!-- Placeholder for hero image -->
+                <div class="image-placeholder">
+                    <i class="fas fa-car-side"></i>
+                    <p>Imagen principal del negocio</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="servicios" class="services">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nuestros Servicios</h2>
+                <p class="section-subtitle">Ofrecemos una amplia gama de servicios para mejorar tu experiencia de manejo</p>
+            </div>
+            <div class="services-grid">
+                <!-- Polarizado -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="service-title">Polarizado Automotriz</h3>
+                    <p class="service-description">Protección UV, privacidad y reducción de calor con películas de alta calidad. Diferentes niveles de opacidad disponibles.</p>
+                    <ul class="service-features">
+                        <li>Películas 3M y LLumar</li>
+                        <li>Garantía de por vida</li>
+                        <li>Protección UV 99%</li>
+                        <li>Instalación profesional</li>
+                    </ul>
+                    <button class="btn btn-outline" onclick="contactWhatsApp('polarizado')">
+                        <i class="fab fa-whatsapp"></i>
+                        Consultar por WhatsApp
+                    </button>
+                </div>
+
+                <!-- Alarmas -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-lock"></i>
+                    </div>
+                    <h3 class="service-title">Sistemas de Alarma</h3>
+                    <p class="service-description">Protege tu vehículo con sistemas de seguridad avanzados. Alarmas con control remoto y funciones inteligentes.</p>
+                    <ul class="service-features">
+                        <li>Arranque remoto</li>
+                        <li>Sensores de movimiento</li>
+                        <li>Notificaciones móviles</li>
+                        <li>Sirenas de alta potencia</li>
+                    </ul>
+                    <button class="btn btn-outline" onclick="contactWhatsApp('alarmas')">
+                        <i class="fab fa-whatsapp"></i>
+                        Consultar por WhatsApp
+                    </button>
+                </div>
+
+                <!-- CarPlay -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <h3 class="service-title">Apple CarPlay / Android Auto</h3>
+                    <p class="service-description">Conecta tu smartphone de forma segura. Navegación, música, llamadas y apps desde la pantalla de tu auto.</p>
+                    <ul class="service-features">
+                        <li>Conexión inalámbrica</li>
+                        <li>Compatible con iPhone/Android</li>
+                        <li>Pantallas táctiles HD</li>
+                        <li>Integración con volante</li>
+                    </ul>
+                    <button class="btn btn-outline" onclick="contactWhatsApp('carplay')">
+                        <i class="fab fa-whatsapp"></i>
+                        Consultar por WhatsApp
+                    </button>
+                </div>
+
+                <!-- Sistemas de Audio -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-volume-up"></i>
+                    </div>
+                    <h3 class="service-title">Sistemas de Audio</h3>
+                    <p class="service-description">Mejora tu experiencia auditiva con equipos de sonido profesionales. Amplificadores, subwoofers y bocinas premium.</p>
+                    <ul class="service-features">
+                        <li>Marcas reconocidas</li>
+                        <li>Sonido envolvente</li>
+                        <li>Instalación profesional</li>
+                        <li>Calibración acústica</li>
+                    </ul>
+                    <button class="btn btn-outline" onclick="contactWhatsApp('audio')">
+                        <i class="fab fa-whatsapp"></i>
+                        Consultar por WhatsApp
+                    </button>
+                </div>
+
+                <!-- Cámaras de Reversa -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3 class="service-title">Cámaras de Reversa</h3>
+                    <p class="service-description">Mayor seguridad al estacionarte. Cámaras de alta resolución con visión nocturna y líneas guía dinámicas.</p>
+                    <ul class="service-features">
+                        <li>Visión nocturna</li>
+                        <li>Líneas de guía</li>
+                        <li>Resistentes al agua</li>
+                        <li>Integración con estéreo</li>
+                    </ul>
+                    <button class="btn btn-outline" onclick="contactWhatsApp('camaras')">
+                        <i class="fab fa-whatsapp"></i>
+                        Consultar por WhatsApp
+                    </button>
+                </div>
+
+                <!-- Accesorios -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3 class="service-title">Accesorios Automotrices</h3>
+                    <p class="service-description">Personaliza tu vehículo con una amplia variedad de accesorios. Desde funcionales hasta estéticos.</p>
+                    <ul class="service-features">
+                        <li>Tapetes personalizados</li>
+                        <li>Fundas para asientos</li>
+                        <li>Sensores de estacionamiento</li>
+                        <li>Luces LED</li>
+                    </ul>
+                    <button class="btn btn-outline" onclick="contactWhatsApp('accesorios')">
+                        <i class="fab fa-whatsapp"></i>
+                        Consultar por WhatsApp
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="nosotros" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">Sobre Nosotros</h2>
+                    <p class="about-description">
+                        Con más de <strong>10 años de experiencia</strong> en el sector automotriz, somos especialistas en 
+                        accesorios y mejoras para vehículos. Nuestro compromiso es brindar servicios de calidad superior 
+                        con las mejores marcas del mercado.
+                    </p>
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <i class="fas fa-certificate"></i>
+                            <div>
+                                <h4>Técnicos Certificados</h4>
+                                <p>Personal capacitado y certificado por las principales marcas</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-tools"></i>
+                            <div>
+                                <h4>Equipos Especializados</h4>
+                                <p>Herramientas y equipos de última generación para cada servicio</p>
+                            </div>
+                        </div>
+                        <div class="about-feature">
+                            <i class="fas fa-handshake"></i>
+                            <div>
+                                <h4>Garantía Total</h4>
+                                <p>Respaldamos nuestro trabajo con garantías extendidas</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" onclick="contactWhatsApp('nosotros')">
+                        <i class="fab fa-whatsapp"></i>
+                        Conoce Más Sobre Nosotros
+                    </button>
+                </div>
+                <div class="about-image">
+                    <!-- Placeholder for about image -->
+                    <div class="image-placeholder">
+                        <i class="fas fa-wrench"></i>
+                        <p>Imagen del taller / equipo de trabajo</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="galeria" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Galería de Trabajos</h2>
+                <p class="section-subtitle">Conoce algunos de nuestros trabajos realizados</p>
+            </div>
+            <div class="gallery-grid">
+                <!-- Gallery items - placeholders -->
+                <div class="gallery-item">
+                    <div class="image-placeholder">
+                        <i class="fas fa-image"></i>
+                        <p>Polarizado</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="image-placeholder">
+                        <i class="fas fa-image"></i>
+                        <p>Sistema de Audio</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="image-placeholder">
+                        <i class="fas fa-image"></i>
+                        <p>CarPlay</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="image-placeholder">
+                        <i class="fas fa-image"></i>
+                        <p>Alarma</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="image-placeholder">
+                        <i class="fas fa-image"></i>
+                        <p>Cámaras</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <div class="image-placeholder">
+                        <i class="fas fa-image"></i>
+                        <p>Accesorios</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Contacto</h2>
+                <p class="section-subtitle">¿Listo para mejorar tu vehículo? Contáctanos ahora</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Dirección</h4>
+                            <p>[Inserta tu dirección aquí]<br>Ciudad, Estado, Código Postal</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Teléfono</h4>
+                            <p>[Inserta tu número de teléfono]</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Horarios</h4>
+                            <p>Lunes a Viernes: 9:00 AM - 6:00 PM<br>Sábados: 9:00 AM - 2:00 PM</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-whatsapp"></i>
+                        <div>
+                            <h4>WhatsApp</h4>
+                            <p>Respuesta inmediata</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-cta">
+                    <h3>¿Tienes alguna pregunta?</h3>
+                    <p>Contáctanos directamente por WhatsApp para recibir atención personalizada</p>
+                    <button class="btn btn-primary btn-large" onclick="contactWhatsApp('contacto')">
+                        <i class="fab fa-whatsapp"></i>
+                        Escribir por WhatsApp
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-car"></i>
+                        <span>AutoStyle Pro</span>
+                    </div>
+                    <p>Especialistas en accesorios automotrices con más de 10 años de experiencia.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Servicios</h4>
+                    <ul>
+                        <li><a href="#servicios">Polarizado</a></li>
+                        <li><a href="#servicios">Alarmas</a></li>
+                        <li><a href="#servicios">CarPlay</a></li>
+                        <li><a href="#servicios">Audio</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> [Tu dirección]</li>
+                        <li><i class="fas fa-phone"></i> [Tu teléfono]</li>
+                        <li><i class="fab fa-whatsapp"></i> WhatsApp</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 AutoStyle Pro. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <div class="whatsapp-float" onclick="contactWhatsApp('float')">
+        <i class="fab fa-whatsapp"></i>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
